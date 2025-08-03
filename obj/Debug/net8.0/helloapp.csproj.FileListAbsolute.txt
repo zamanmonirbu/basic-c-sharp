@@ -1,0 +1,14 @@
+/home/md-moniruzzaman/Documents/C#/helloapp/bin/Debug/net8.0/helloapp
+/home/md-moniruzzaman/Documents/C#/helloapp/bin/Debug/net8.0/helloapp.deps.json
+/home/md-moniruzzaman/Documents/C#/helloapp/bin/Debug/net8.0/helloapp.runtimeconfig.json
+/home/md-moniruzzaman/Documents/C#/helloapp/bin/Debug/net8.0/helloapp.dll
+/home/md-moniruzzaman/Documents/C#/helloapp/bin/Debug/net8.0/helloapp.pdb
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/helloapp.GeneratedMSBuildEditorConfig.editorconfig
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/helloapp.AssemblyInfoInputs.cache
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/helloapp.AssemblyInfo.cs
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/helloapp.csproj.CoreCompileInputs.cache
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/helloapp.dll
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/refint/helloapp.dll
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/helloapp.pdb
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/helloapp.genruntimeconfig.cache
+/home/md-moniruzzaman/Documents/C#/helloapp/obj/Debug/net8.0/ref/helloapp.dll
